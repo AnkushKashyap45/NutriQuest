@@ -1,0 +1,11 @@
+{
+  "title": "NutriQuest — Kids Nutrition Learning App",
+  "description": "An engaging nutrition learning app for children, with a welcoming login page and fun quizzes that teach balanced diets and food groups.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
